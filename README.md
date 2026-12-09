@@ -73,6 +73,7 @@ The recorder is bundled by VideoWhisper's WordPress recorder plugins:
 
 - [Video Posts Webcam Recorder](https://wordpress.org/plugins/video-posts-webcam-recorder/)
 - [Video Comments Webcam Recorder](https://wordpress.org/plugins/video-comments-webcam-recorder/)
+- [Video for Tutor LMS](https://wordpress.org/plugins/videowhisper-video-for-tutor-lms/)
 
 The plugins can save accepted media to the WordPress Media Library and expose recorder media information on the resulting attachment. Their integration options control which capture types are available in each workflow.
 

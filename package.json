@@ -1,11 +1,13 @@
 {
   "name": "videowhisper-recorder-development",
   "private": true,
-  "version": "0.1.1",
+  "version": "0.1.2",
   "license": "GPL-2.0-or-later",
   "type": "module",
   "scripts": {
     "build": "npm run build --workspaces --if-present",
+    "prebuild:wordpress": "npm run typecheck",
+    "build:wordpress": "npm run build --workspace @videowhisper/recorder-vanilla -- --mode wordpress",
     "dev": "vite --host 127.0.0.1 --port 5177",
     "dev:local": "node tools/start-local-dev.mjs",
     "test": "vitest run",
@@ -45,5 +47,8 @@
   },
   "engines": {
     "node": ">=20"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.2"
   }
 }

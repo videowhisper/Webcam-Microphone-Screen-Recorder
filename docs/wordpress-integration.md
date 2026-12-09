@@ -1,11 +1,12 @@
 # WordPress integration
 
-VideoWhisper bundles this recorder in two WordPress plugins:
+VideoWhisper bundles this recorder in three WordPress plugins:
 
 - [Video Posts Webcam Recorder](https://wordpress.org/plugins/video-posts-webcam-recorder/) adds recordings to WordPress post and video-sharing workflows.
 - [Video Comments Webcam Recorder](https://wordpress.org/plugins/video-comments-webcam-recorder/) adds recordings to WordPress comments and comment forms.
+- [Video for Tutor LMS](https://wordpress.org/plugins/videowhisper-video-for-tutor-lms/) captures media in Tutor LMS Course Builder.
 
-Both plugins use the same browser recorder assets. Their recorder settings select the available capture types and their integration settings decide whether accepted media is saved to the WordPress Media Library. Video workflows can optionally pass accepted videos to compatible VideoWhisper video-sharing integrations; audio, photos, and screenshots remain Media Library items.
+All three plugins use the same browser recorder assets. Their recorder settings select the available capture types and their integration settings decide whether accepted media is saved to the WordPress Media Library. Video workflows can optionally pass accepted videos to compatible VideoWhisper video-sharing integrations; audio, photos, and screenshots remain Media Library items.
 
 ## Available capture types
 
@@ -27,20 +28,21 @@ Accepted results include the upload URL or WordPress attachment information and 
 
 ## Update the bundled recorder assets
 
-From the exact source revision named in the plugin's `recorder/build-manifest.json`:
+From the source revision named in the host's build manifest:
 
 ```bash
 npm ci
 npm run typecheck
 npm run test
 npm run build
+npm run build:wordpress
 ```
 
-Copy only `packages/recorder-vanilla/dist/videowhisper-recorder.browser.js` and `videowhisper-recorder.css` to the selected plugin's `recorder/` directory. Remove the JavaScript sourceMappingURL line and retain one final newline. Do not copy source maps, dependency directories, development servers or private app variants. Review and qualify each plugin independently before publishing it. The manifest records the exact source revision, build inputs and output checksums.
+Copy `videowhisper-recorder.browser.js` and `videowhisper-recorder.css` together from `packages/recorder-vanilla/dist-wordpress/`. Use `recorder/` in Posts and Comments, and `assets/recorder/` in Tutor LMS. Enqueue the browser script after the WordPress 6.9+ handles `wp-element` and `react-jsx-runtime`. The standalone browser, ESM and iframe outputs retain their own React dependencies. The build manifest records inputs and asset hashes. Ship only the production assets and notices.
 
 ### Installed local app extension
 
-The WordPress adapters own permissions, upload limits, media associations and accepted-result handling. Their versioned hook lets an installed extension supply its own local app, without adding private implementation or unlock flags to this Free source:
+The WordPress adapters own permissions, upload limits, media associations and accepted-result handling. Their versioned hook lets an installed extension supply a local app. A host whose context includes `script_runtime_contract` set to `1` accepts `script_runtime: wordpress` in the replacement descriptor. This selects the fixed WordPress React and JSX handles. The host validates URLs and retains the existing fallback and configuration contracts:
 
 ```php
 add_filter('videowhisper_recorder_app_assets_v1', function ($assets, $context) {
