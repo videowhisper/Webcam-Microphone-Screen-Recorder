@@ -12,15 +12,21 @@ Record a short practice lesson in Course Builder, review the clip and save it to
 
 Open a course in **Tutor LMS → Courses** and go to **Curriculum** in Course Builder. Edit a lesson, then select **Capture Video** in the video area. You can also use **Media Capture** where Tutor opens the WordPress Media Library. Choose **Webcam Video**, select **Continue**, and grant camera and microphone access when your browser asks.
 
+![Tutor LMS lesson editor with Capture Video in the native video area](https://ps.w.org/videowhisper-video-for-tutor-lms/assets/screenshot-1.png?rev=3856770)
+
 ## 3. Record, review and save
 
 Start recording, speak or demonstrate something for a few seconds, and stop. Play the preview and check the framing and sound. Select **Accept and send** to save the clip to the Media Library and attach it to the lesson. Select **Update**, then save the course. Reopen the lesson to confirm the video is still selected before publishing.
+
+![The recorder's review screen with the sample clip and Accept and send button](https://ps.w.org/videowhisper-video-for-tutor-lms/assets/screenshot-2.png?rev=3856770)
 
 If you only need a voice note, use **Microphone Audio** from the lesson description's media capture action. This adds an audio attachment. The lesson's video area expects a video clip.
 
 ## 4. Check learner playback
 
 When the course is ready, publish it through Tutor LMS. Sign in to a separate browser profile as an enrolled learner. Open the lesson, press Play and check the picture and sound. [See the capture workflow in the listing gallery](https://wordpress.org/plugins/videowhisper-video-for-tutor-lms/#screenshots)
+
+![An enrolled learner playing the recorded clip in the Botanical Sketchbook lesson](https://ps.w.org/videowhisper-video-for-tutor-lms/assets/screenshot-4.png?rev=3856770)
 
 ## If the recorder does not open
 
