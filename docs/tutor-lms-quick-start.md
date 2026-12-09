@@ -4,7 +4,7 @@ Record a short practice lesson in Course Builder, review the clip and save it to
 
 ## 1. Install both plugins
 
-1. In WordPress, go to **Plugins → Add New Plugin**. Search for **Tutor LMS**, select **Install Now**, then **Activate**.
+1. In WordPress, go to **Plugins → Add New Plugin**. Search for **Tutor LMS**, select **Install Now**, then **Activate**. If Tutor LMS opens its setup wizard, finish or skip it and return to the dashboard.
 2. Repeat those steps for **VideoWhisper Video for Tutor LMS**. [Tutor LMS](https://wordpress.org/plugins/tutor/) · [VideoWhisper Video for Tutor LMS](https://wordpress.org/plugins/videowhisper-video-for-tutor-lms/)
 3. Sign in as an instructor who can edit a course and upload media, or as the WordPress administrator. Use a current browser on an HTTPS site and check that WordPress allows files of the size you plan to record. Capture uses your site's Media Library and requires no VideoWhisper account.
 
