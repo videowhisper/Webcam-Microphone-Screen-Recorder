@@ -12,7 +12,9 @@ Record a short practice lesson in Course Builder, review the clip and save it to
 
 Open a course in **Tutor LMS → Courses** and go to **Curriculum** in Course Builder. Edit a lesson, then select **Capture Video** in the video area. You can also use **Media Capture** where Tutor opens the WordPress Media Library. Choose **Webcam Video**, select **Continue**, and grant camera and microphone access when your browser asks.
 
-![Tutor LMS lesson editor with Capture Video in the native video area](https://ps.w.org/videowhisper-video-for-tutor-lms/assets/screenshot-1.png?rev=3856770)
+[![Tutor LMS lesson editor with Capture Video between Upload Video and Add from URL in the Video panel][lesson-recorder]][lesson-recorder]
+
+[lesson-recorder]: https://ps.w.org/videowhisper-video-for-tutor-lms/assets/screenshot-1.png?rev=3862485
 
 ## 3. Record, review and save
 
