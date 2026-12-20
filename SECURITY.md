@@ -21,3 +21,7 @@ disclosure.
 - Add CAPTCHA, quotas, and malware scanning before running a public anonymous
   upload demo.
 - Use HTTPS and set a stricter CSP for your deployment host.
+
+## Dependency maintenance · 2026-12-20
+
+The source lock uses semver 6.3.2 for [GHSA-rfgr-cjwv-66j6](https://github.com/advisories/GHSA-rfgr-cjwv-66j6). Clean builds before and after the patch reproduced all 24 generated JavaScript/CSS files; typecheck, unit tests and the full npm audit passed. Keep the existing cross-spawn 7.1.2 pin and rerun the full audit with each toolchain update.
